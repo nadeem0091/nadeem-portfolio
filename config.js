@@ -17,7 +17,7 @@ window.SITE_CONFIG = {
 
   // 3) Project screenshots. Add a PNG (about 1600x900) next to index.html named
   //    project-<name>.png, then add <name> here.
-  //    Names: callassist, baltoro, peaklink, openbuild-hub, sarai, multipair-ai,
+  //    Names: callassist-voice, callassist, baltoro, peaklink, openbuild-hub, sarai, multipair-ai,
   //           viralclipper, triagent-studio, scrollstop, fastload
   //    Example: project-callassist.png  →  add "callassist"
   PROJECT_SCREENSHOTS: ["baltoro", "openbuild-hub"],
