@@ -1,9 +1,15 @@
 # Muhammad Nadeem — Portfolio
 
-Personal portfolio website. Static HTML/CSS, no build step.
+Static website (HTML, CSS, JS). No build step. Deployed on Vercel.
 
-## Deploy on Vercel
-1. Push this folder to a GitHub repo.
-2. On vercel.com: Add New → Project → import the repo → Deploy (framework: Other).
+## What to edit
+Open `config.js`:
+- `FORMSPREE_ID` — your Formspree form ID, so the contact form works.
+- `SERVICE_PRICES` — starting prices; empty shows "Free quote".
+- `PROJECT_SCREENSHOTS` — screenshots named `project-<name>.png` next to index.html.
+- `TESTIMONIALS` — real client reviews; the section stays hidden while empty.
 
-Live preview locally: open `index.html` in a browser.
+## Deploy
+Vercel → project → Deployments → drop this folder (or connect the GitHub repo).
+
+All files sit in one folder (no subfolders) so the site can be redeployed by dropping the files on Vercel.
